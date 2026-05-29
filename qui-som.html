@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qui som — ENIA Transport Sanitari</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">ENIA</a>
+    <div class="nav-links">
+      <a href="index.html">Inici</a>
+      <a href="qui-som.html" class="active">Qui som</a>
+      <a href="contacte.html">Contacte</a>
+    </div>
+    <button class="nav-burger" onclick="toggleMenu()">☰</button>
+  </nav>
+  <div class="nav-mobile" id="mobileMenu">
+    <a href="index.html" onclick="toggleMenu()">Inici</a>
+    <a href="qui-som.html" onclick="toggleMenu()">Qui som</a>
+    <a href="contacte.html" onclick="toggleMenu()">Contacte</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <span class="section-tag">L'empresa</span>
+      <h1>Qui som</h1>
+      <p>Coneix l'equip i la història darrere d'ENIA</p>
+    </div>
+    <div class="page-hero-bg"></div>
+  </section>
+
+  <!-- HISTORIA -->
+  <section class="historia">
+    <div class="container historia-inner">
+      <div class="historia-text">
+        <span class="section-tag">La nostra història</span>
+        <h2>Deu anys salvant vides</h2>
+        <p>ENIA va néixer el 2014 de la mà d'un grup de professionals del sector sanitari amb una missió clara: oferir un servei de transport sanitari de qualitat, humà i accessible a tota l'àrea metropolitana de Barcelona.</p>
+        <p>Des dels nostres inicis, hem crescut fins a comptar amb una flota de vehicles de última generació i un equip de Tècnics en Emergències Sanitàries (TES) altament qualificats. El nostre compromís amb la millora contínua ens ha portat a obtenir les certificacions més exigents del sector.</p>
+        <p>Ara iniciem una nova etapa: la transformació digital, per continuar oferint el millor servei als nostres clients i adaptar-nos als reptes del futur.</p>
+      </div>
+      <div class="historia-timeline">
+        <div class="tl-item">
+          <div class="tl-year">2014</div>
+          <div class="tl-dot"></div>
+          <div class="tl-desc">Fundació d'ENIA amb 3 vehicles i 8 professionals</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2016</div>
+          <div class="tl-dot"></div>
+          <div class="tl-desc">Ampliació de la flota i primer contracte amb hospital públic</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2019</div>
+          <div class="tl-dot"></div>
+          <div class="tl-desc">Certificació de qualitat ISO 9001 i incorporació de vehicles adaptats</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2020</div>
+          <div class="tl-dot"></div>
+          <div class="tl-desc">Resposta a la pandèmia COVID-19, servei essencial les 24h</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2024</div>
+          <div class="tl-dot active"></div>
+          <div class="tl-desc">Inici del Pla de Transformació Digital</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALORS -->
+  <section class="valors">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Els nostres valors</span>
+        <h2>El que ens defineix</h2>
+      </div>
+      <div class="valors-grid">
+        <div class="valor-card">
+          <div class="valor-num">01</div>
+          <h3>Professionalitat</h3>
+          <p>Tot el nostre equip compta amb la titulació TES i formació contínua en protocols d'emergències i noves tecnologies sanitàries.</p>
+        </div>
+        <div class="valor-card">
+          <div class="valor-num">02</div>
+          <h3>Humanitat</h3>
+          <p>Tractem cada pacient amb la dignitat i el respecte que mereix. Som conscients que en els nostres moments més vulnerables, el tracte humà ho és tot.</p>
+        </div>
+        <div class="valor-card">
+          <div class="valor-num">03</div>
+          <h3>Rapidesa</h3>
+          <p>El temps és crític en el transport sanitari. Els nostres protocols asseguren el temps de resposta més baix possible en cada servei.</p>
+        </div>
+        <div class="valor-card">
+          <div class="valor-num">04</div>
+          <h3>Sostenibilitat</h3>
+          <p>Incorporem vehicles elèctrics a la nostra flota i apostem per pràctiques de manteniment que minimitzen el nostre impacte ambiental.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIP -->
+  <section class="equip">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">L'equip directiu</span>
+        <h2>Les persones darrere d'ENIA</h2>
+      </div>
+      <div class="equip-grid">
+        <div class="equip-card">
+          <div class="equip-avatar">MR</div>
+          <h3>Marc Rodríguez</h3>
+          <span class="equip-rol">Director General</span>
+          <p>TES amb 15 anys d'experiència. Fundador d'ENIA i responsable de la visió estratègica de l'empresa.</p>
+        </div>
+        <div class="equip-card">
+          <div class="equip-avatar">LP</div>
+          <h3>Laura Puig</h3>
+          <span class="equip-rol">Directora d'Operacions</span>
+          <p>Experta en gestió de flotes sanitàries. Coordina els serveis diaris i vetlla per la qualitat assistencial.</p>
+        </div>
+        <div class="equip-card">
+          <div class="equip-avatar">JM</div>
+          <h3>Jordi Mas</h3>
+          <span class="equip-rol">Cap de Recursos Humans</span>
+          <p>Especialista en selecció i formació de professionals TES. Impulssor del nou Pla de Transformació Digital.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">ENIA</span>
+        <p>Transport sanitari professional a l'àrea metropolitana de Barcelona.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Inici</a>
+        <a href="qui-som.html">Qui som</a>
+        <a href="contacte.html">Contacte</a>
+      </div>
+      <div class="footer-contact">
+        <span>📞 +34 932 000 111</span>
+        <span>✉️ info@enia-transport.cat</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 ENIA Transport Sanitari S.L. — Tots els drets reservats</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

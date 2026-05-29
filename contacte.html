@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacte — ENIA Transport Sanitari</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">ENIA</a>
+    <div class="nav-links">
+      <a href="index.html">Inici</a>
+      <a href="qui-som.html">Qui som</a>
+      <a href="contacte.html" class="active">Contacte</a>
+    </div>
+    <button class="nav-burger" onclick="toggleMenu()">☰</button>
+  </nav>
+  <div class="nav-mobile" id="mobileMenu">
+    <a href="index.html" onclick="toggleMenu()">Inici</a>
+    <a href="qui-som.html" onclick="toggleMenu()">Qui som</a>
+    <a href="contacte.html" onclick="toggleMenu()">Contacte</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <span class="section-tag">Contacte</span>
+      <h1>Parlem</h1>
+      <p>Estem aquí per atendre't quan ho necessitis</p>
+    </div>
+    <div class="page-hero-bg"></div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contacte-section">
+    <div class="container contacte-inner">
+
+      <!-- INFO -->
+      <div class="contact-info">
+        <h2>Informació de contacte</h2>
+        <p>Posa't en contacte amb nosaltres per qualsevol consulta sobre els nostres serveis. Estem disponibles les 24 hores.</p>
+
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong>Telèfon</strong>
+              <a href="tel:+34932000111">+34 932 000 111</a>
+              <span class="contact-sub">Disponible 24h / 365 dies</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <strong>Correu electrònic</strong>
+              <a href="mailto:info@enia-transport.cat">info@enia-transport.cat</a>
+              <span class="contact-sub">Resposta en menys de 24h</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Adreça</strong>
+              <span>Carrer de la Salut, 42</span>
+              <span>08025 Barcelona</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <strong>Horari d'oficina</strong>
+              <span>Dilluns – Divendres: 8:00 – 18:00</span>
+              <span>Servei d'urgències: 24/7</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <span>Segueix-nos:</span>
+          <a href="#" class="social-btn">Instagram</a>
+          <a href="#" class="social-btn">LinkedIn</a>
+          <a href="#" class="social-btn">YouTube</a>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <div class="contact-form-wrap">
+        <h2>Envia'ns un missatge</h2>
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nom</label>
+              <input type="text" placeholder="El teu nom" required>
+            </div>
+            <div class="form-group">
+              <label>Cognoms</label>
+              <input type="text" placeholder="Els teus cognoms" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Correu electrònic</label>
+            <input type="email" placeholder="correu@exemple.com" required>
+          </div>
+          <div class="form-group">
+            <label>Telèfon</label>
+            <input type="tel" placeholder="+34 600 000 000">
+          </div>
+          <div class="form-group">
+            <label>Assumpte</label>
+            <select>
+              <option value="">Selecciona una opció...</option>
+              <option>Sol·licitud de pressupost</option>
+              <option>Transport urgent</option>
+              <option>Transport programat</option>
+              <option>Transport adaptat</option>
+              <option>Cobertura d'esdeveniments</option>
+              <option>Altra consulta</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Missatge</label>
+            <textarea placeholder="Descriu la teva consulta..." rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full">Enviar missatge →</button>
+          <div class="form-success" id="formSuccess">
+            ✓ Missatge enviat correctament. Ens posarem en contacte aviat.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section class="map-section">
+    <div class="map-header">
+      <div class="container">
+        <h2>On estem</h2>
+        <p>Carrer de la Salut, 42 — 08025 Barcelona</p>
+      </div>
+    </div>
+    <div class="map-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2992.8!2d2.1687!3d41.4036!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4a2f8c4b3!2sCarrer+de+la+Salut%2C+42%2C+08025+Barcelona!5e0!3m2!1sca!2ses!4v1"
+        width="100%"
+        height="450"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">ENIA</span>
+        <p>Transport sanitari professional a l'àrea metropolitana de Barcelona.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Inici</a>
+        <a href="qui-som.html">Qui som</a>
+        <a href="contacte.html">Contacte</a>
+      </div>
+      <div class="footer-contact">
+        <span>📞 +34 932 000 111</span>
+        <span>✉️ info@enia-transport.cat</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 ENIA Transport Sanitari S.L. — Tots els drets reservats</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

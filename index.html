@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ENIA — Transport Sanitari</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">ENIA</a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Inici</a>
+      <a href="qui-som.html">Qui som</a>
+      <a href="contacte.html">Contacte</a>
+    </div>
+    <button class="nav-burger" onclick="toggleMenu()">☰</button>
+  </nav>
+  <div class="nav-mobile" id="mobileMenu">
+    <a href="index.html" onclick="toggleMenu()">Inici</a>
+    <a href="qui-som.html" onclick="toggleMenu()">Qui som</a>
+    <a href="contacte.html" onclick="toggleMenu()">Contacte</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="pulse-ring r1"></div>
+      <div class="pulse-ring r2"></div>
+      <div class="pulse-ring r3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-tag">Transport Sanitari · Barcelona</div>
+      <h1 class="hero-title">
+        <span class="line">Quan cada</span>
+        <span class="line accent">segon</span>
+        <span class="line">compta.</span>
+      </h1>
+      <p class="hero-sub">Serveis de transport sanitari urgent i programat amb els més alts estàndards de qualitat i seguretat.</p>
+      <div class="hero-cta">
+        <a href="contacte.html" class="btn-primary">Contacta'ns</a>
+        <a href="qui-som.html" class="btn-ghost">Qui som</a>
+      </div>
+    </div>
+    <div class="hero-stat-bar">
+      <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Anys d'experiència</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">24/7</span><span class="stat-label">Disponibilitat</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Compromís</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">BCN</span><span class="stat-label">Àrea metropolitana</span></div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Els nostres serveis</span>
+        <h2>Transport sanitari<br>a mida de cada necessitat</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" style="--delay:0s">
+          <div class="service-icon">🚑</div>
+          <h3>Transport Urgent</h3>
+          <p>Resposta immediata per a urgències mèdiques. Equip qualificat disponible les 24 hores, els 365 dies de l'any.</p>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-card" style="--delay:0.1s">
+          <div class="service-icon">🏥</div>
+          <h3>Transport Programat</h3>
+          <p>Trasllats planificats entre centres hospitalaris, residències i domicilis amb la màxima comoditat per al pacient.</p>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-card" style="--delay:0.2s">
+          <div class="service-icon">♿</div>
+          <h3>Transport Adaptat</h3>
+          <p>Vehicles especialment equipats per a persones amb mobilitat reduïda. Accessibilitat total garantida.</p>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-card" style="--delay:0.3s">
+          <div class="service-icon">🏢</div>
+          <h3>Cobertura d'Esdeveniments</h3>
+          <p>Servei mèdic de suport per a esdeveniments esportius, concerts, fires i qualsevol acte multitudinari.</p>
+          <div class="service-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why">
+    <div class="container why-inner">
+      <div class="why-text">
+        <span class="section-tag">Per què ENIA?</span>
+        <h2>Professionals<br>del transport<br>sanitari</h2>
+        <p>Amb més d'una dècada d'experiència a l'àrea metropolitana de Barcelona, ENIA combina la professionalitat del nostre equip TES amb vehicles de última generació.</p>
+        <ul class="why-list">
+          <li><span class="check">✓</span> TES titulats i amb formació contínua</li>
+          <li><span class="check">✓</span> Flota equipada amb material homologat</li>
+          <li><span class="check">✓</span> Protocol·litzats per la Generalitat de Catalunya</li>
+          <li><span class="check">✓</span> Assegurança de responsabilitat civil completa</li>
+        </ul>
+        <a href="qui-som.html" class="btn-primary">Coneix l'equip</a>
+      </div>
+      <div class="why-visual">
+        <div class="visual-card vc1">
+          <div class="vc-icon">⚡</div>
+          <div class="vc-text">
+            <strong>Temps de resposta</strong>
+            <span>&lt; 8 minuts en zona urbana</span>
+          </div>
+        </div>
+        <div class="visual-card vc2">
+          <div class="vc-icon">📋</div>
+          <div class="vc-text">
+            <strong>Homologació</strong>
+            <span>Generalitat de Catalunya</span>
+          </div>
+        </div>
+        <div class="visual-card vc3">
+          <div class="vc-icon">🛡️</div>
+          <div class="vc-text">
+            <strong>Seguretat</strong>
+            <span>Protocols ISO certificats</span>
+          </div>
+        </div>
+        <div class="visual-bg-circle"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band">
+    <div class="container cta-inner">
+      <div>
+        <h2>Necessites el nostre servei?</h2>
+        <p>Estem disponibles les 24 hores. Truca'ns o envia'ns un missatge.</p>
+      </div>
+      <a href="contacte.html" class="btn-primary btn-large">Contacta ara →</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">ENIA</span>
+        <p>Transport sanitari professional a l'àrea metropolitana de Barcelona.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Inici</a>
+        <a href="qui-som.html">Qui som</a>
+        <a href="contacte.html">Contacte</a>
+      </div>
+      <div class="footer-contact">
+        <span>📞 +34 932 000 111</span>
+        <span>✉️ info@enia-transport.cat</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 ENIA Transport Sanitari S.L. — Tots els drets reservats</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
